@@ -1,0 +1,4 @@
+﻿seed,model,dataset,config,test_accuracy,test_f1_ai,train_loss,val_loss
+42,arabert,medium,default,0.9452,0.9141,0.0001,0.4566
+123,arabert,medium,default,0.9485,0.9237,0.0004,0.5037
+456,arabert,medium,default,0.951,0.9237,0.0086,0.3886

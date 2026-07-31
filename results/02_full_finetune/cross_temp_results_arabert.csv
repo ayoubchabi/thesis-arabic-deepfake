@@ -1,0 +1,7 @@
+﻿model,train_temp,test_temp,config,test_accuracy,test_f1_ai,test_f1_human,test_size,test_ai_count
+arabert,low,high,default,0.9626,0.895,0.9772,1122,194
+arabert,high,low,default,0.7697,0.5113,0.8494,1129,396
+arabert,medium,low,default,0.9413,0.9124,0.9559,1295,450
+arabert,medium,high,default,0.9707,0.9128,0.9824,1295,214
+arabert,low,medium,default,0.9519,0.9284,0.9638,1122,378
+arabert,high,medium,default,0.8087,0.6044,0.8738,1129,381

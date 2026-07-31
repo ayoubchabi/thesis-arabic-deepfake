@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large files
+pandoc-3.1.11/
+pandoc.zip
+*.pdf
+minimal_test.*
+test_*.pdf
+
+# State/logs (can be regenerated)
+state/
+logs/
+
+# Data (large Arabic text files)
+data/raw/
+
+# Pandoc
+minimal_test.html

@@ -1,0 +1,114 @@
+======================================================================
+  LIME XAI REPORT: TF-IDF + LR / SVM Baselines
+======================================================================
+
+Total rows: 1020
+Models: ['LogisticRegression', 'SVM']
+Temperatures: ['low', 'medium', 'high']
+LIME seeds: [42, 123, 456]
+
+----------------------------------------------------------------------
+  1. OVERALL FEATURE IMPORTANCE STRENGTH
+----------------------------------------------------------------------
+                      mean     std  median  mean_abs  median_abs
+model                                                           
+LogisticRegression  0.0240  0.0625  0.0287     0.053      0.0424
+SVM                 0.0324  0.1009  0.0328     0.080      0.0698
+
+----------------------------------------------------------------------
+  2. BY TEMPERATURE
+----------------------------------------------------------------------
+
+  LogisticRegression:
+         low:  mean=+0.0240  std=0.0479  |mean|=0.0439  |median|=0.0369
+      medium:  mean=+0.0184  std=0.0666  |mean|=0.0553  |median|=0.0422
+        high:  mean=+0.0303  std=0.0706  |mean|=0.0597  |median|=0.0528
+
+  SVM:
+         low:  mean=+0.0281  std=0.0705  |mean|=0.0600  |median|=0.0457
+      medium:  mean=+0.0256  std=0.1178  |mean|=0.0914  |median|=0.0763
+        high:  mean=+0.0446  std=0.1068  |mean|=0.0880  |median|=0.0771
+
+----------------------------------------------------------------------
+  3. LIME STABILITY (avg Spearman rho across 3 seed pairs)
+----------------------------------------------------------------------
+
+  LogisticRegression:
+         low:  mean rho=0.9603  +/- 0.0335
+      medium:  mean rho=0.9619  +/- 0.0327
+        high:  mean rho=0.9157  +/- 0.0971
+
+  SVM:
+         low:  mean rho=0.9406  +/- 0.0518
+      medium:  mean rho=0.9235  +/- 0.0831
+        high:  mean rho=0.9481  +/- 0.0390
+
+----------------------------------------------------------------------
+  4. TOP-15 WORDS BY |MEAN WEIGHT| (across all temps/seeds)
+----------------------------------------------------------------------
+
+  LogisticRegression:
+    بنسبة                      mean=+0.3440  |abs|=0.3440  count=3
+    لأن                        mean=+0.1941  |abs|=0.1941  count=3
+    السياق                     mean=+0.1271  |abs|=0.1271  count=12
+    زيادة                      mean=+0.1191  |abs|=0.1191  count=6
+    حيث                        mean=+0.1180  |abs|=0.1180  count=3
+    وال                        mean=+0.1091  |abs|=0.1091  count=3
+    نجاح                       mean=+0.1030  |abs|=0.1030  count=3
+    ما                         mean=-0.1026  |abs|=0.1026  count=9
+    عام                        mean=+0.0967  |abs|=0.0967  count=3
+    وفقا                       mean=+0.0954  |abs|=0.0954  count=6
+    وبالتالي                   mean=+0.0936  |abs|=0.0936  count=3
+    أعلنت                      mean=+0.0896  |abs|=0.0896  count=3
+    العالمي                    mean=+0.0872  |abs|=0.0872  count=3
+    المهم                      mean=+0.0841  |abs|=0.0841  count=9
+    هذا                        mean=+0.0837  |abs|=0.0837  count=15
+
+  SVM:
+    بنسبة                      mean=+0.5276  |abs|=0.5276  count=3
+    لأن                        mean=+0.3636  |abs|=0.3636  count=3
+    حيث                        mean=+0.2490  |abs|=0.2490  count=3
+    سجل                        mean=+0.2310  |abs|=0.2310  count=3
+    وال                        mean=+0.2125  |abs|=0.2125  count=3
+    نجاح                       mean=+0.2098  |abs|=0.2098  count=3
+    زيادة                      mean=+0.1905  |abs|=0.1905  count=6
+    السياق                     mean=+0.1782  |abs|=0.1782  count=12
+    وهذا                       mean=-0.1732  |abs|=0.1732  count=3
+    لاحقا                      mean=-0.1588  |abs|=0.1588  count=3
+    أعلنت                      mean=+0.1454  |abs|=0.1454  count=3
+    وبالتالي                   mean=+0.1441  |abs|=0.1441  count=3
+    التجربة                    mean=-0.1428  |abs|=0.1428  count=3
+    بلغ                        mean=+0.1398  |abs|=0.1398  count=3
+    يورو                       mean=-0.1385  |abs|=0.1385  count=3
+
+----------------------------------------------------------------------
+  5. MOST INFLUENTIAL WORDS (top-3 per model by |mean|, count>=10)
+----------------------------------------------------------------------
+
+  LogisticRegression:
+    السياق                     mean=+0.1271  |abs|=0.1271  n=12
+    هذا                        mean=+0.0837  |abs|=0.0837  n=15
+    في                         mean=+0.0499  |abs|=0.0499  n=27
+
+  SVM:
+    السياق                     mean=+0.1782  |abs|=0.1782  n=12
+    هذا                        mean=+0.1043  |abs|=0.1043  n=15
+    في                         mean=+0.0663  |abs|=0.0663  n=20
+
+----------------------------------------------------------------------
+  6. TEMPERATURE EFFECT ON FEATURE IMPORTANCE
+----------------------------------------------------------------------
+
+  LogisticRegression:
+            mean:  low=0.0240  medium=0.0184  high=0.0303  (non-monotonic)
+        mean_abs:  low=0.0439  medium=0.0553  high=0.0597  (increasing)
+      median_abs:  low=0.0369  medium=0.0422  high=0.0528  (increasing)
+
+  SVM:
+            mean:  low=0.0281  medium=0.0256  high=0.0446  (non-monotonic)
+        mean_abs:  low=0.0600  medium=0.0914  high=0.0880  (non-monotonic)
+      median_abs:  low=0.0457  medium=0.0763  high=0.0771  (increasing)
+
+======================================================================
+  END OF REPORT
+======================================================================

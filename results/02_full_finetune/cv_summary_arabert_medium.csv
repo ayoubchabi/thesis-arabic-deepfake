@@ -1,0 +1,2 @@
+﻿accuracy_mean,accuracy_std,f1_ai_mean,f1_ai_std,f1_human_mean,f1_human_std,precision_ai_mean,precision_ai_std,recall_ai_mean,recall_ai_std,auc_roc_mean,auc_roc_std,n_folds,model,dataset,config
+0.955,0.0022,0.9302,0.0031,0.9667,0.0017,0.9597,0.0078,0.9027,0.0068,0.9795,0.0056,5,arabert,medium,default
